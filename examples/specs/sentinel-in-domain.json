@@ -1,0 +1,21 @@
+{
+  "name": "域允许键拼接哨兵",
+  "description": "域显式允许 U+0000，而键正是用 U+0000 拼接各段 —— 段边界与内容边界无法区分。",
+  "domain": {
+    "profile": "ascii-ident",
+    "minLength": 1,
+    "maxLength": 2,
+    "extraAllowed": [
+      "\u0000"
+    ]
+  },
+  "separator": "::",
+  "steps": [
+    {
+      "kind": "casefold"
+    }
+  ],
+  "intent": {
+    "caseInsensitive": true
+  }
+}

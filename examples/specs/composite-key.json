@@ -1,0 +1,18 @@
+{
+  "name": "复合键（租户::用户名）",
+  "description": "分隔符 \"::\"，两段分别折叠。域不允许 \":\"，所以两段各自受域约束。",
+  "domain": {
+    "profile": "ascii-ident-dash",
+    "minLength": 1,
+    "maxLength": 2
+  },
+  "separator": "::",
+  "steps": [
+    {
+      "kind": "casefold"
+    }
+  ],
+  "intent": {
+    "caseInsensitive": true
+  }
+}

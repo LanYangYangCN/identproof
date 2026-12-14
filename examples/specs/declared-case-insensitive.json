@@ -1,0 +1,18 @@
+{
+  "name": "声明了但没实现",
+  "description": "声明 caseInsensitive，策略只有 normalize(NFC) —— 声明与实现相反。",
+  "domain": {
+    "profile": "ascii-ident",
+    "minLength": 1,
+    "maxLength": 2
+  },
+  "steps": [
+    {
+      "kind": "normalize",
+      "form": "NFC"
+    }
+  ],
+  "intent": {
+    "caseInsensitive": true
+  }
+}

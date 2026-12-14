@@ -1,0 +1,17 @@
+{
+  "name": "不可达的声明",
+  "description": "声明 ignoreWhitespace，但域 profile=ascii-ident 不允许空格 —— 这条声明永远不会被触发。",
+  "domain": {
+    "profile": "ascii-ident",
+    "minLength": 1,
+    "maxLength": 2
+  },
+  "steps": [
+    {
+      "kind": "trim-ascii"
+    }
+  ],
+  "intent": {
+    "ignoreWhitespace": true
+  }
+}

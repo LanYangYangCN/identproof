@@ -1,0 +1,11 @@
+{
+  "name": "恒等策略",
+  "description": "无任何步骤，域有界。三条义务都该成立。",
+  "domain": {
+    "profile": "ascii-ident",
+    "minLength": 1,
+    "maxLength": 1
+  },
+  "steps": [],
+  "intent": {}
+}

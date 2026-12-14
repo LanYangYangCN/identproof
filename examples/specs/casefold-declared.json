@@ -1,0 +1,17 @@
+{
+  "name": "用户名折叠（已声明大小写不敏感）",
+  "description": "与 casefold-collision 同一策略，但 intent 声明了 caseInsensitive —— 合并是设计目标。",
+  "domain": {
+    "profile": "ascii-ident-dash",
+    "minLength": 1,
+    "maxLength": 2
+  },
+  "steps": [
+    {
+      "kind": "casefold"
+    }
+  ],
+  "intent": {
+    "caseInsensitive": true
+  }
+}

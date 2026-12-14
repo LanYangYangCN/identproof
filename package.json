@@ -1,0 +1,51 @@
+{
+  "name": "identproof",
+  "version": "0.1.0",
+  "description": "Prove whether an identifier identity policy is sound: idempotence, injectivity over the declared domain, and consistency with the declared merge intent",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "identproof": "bin/identproof.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./rules": "./src/rules.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "scripts",
+    "test",
+    "README.md",
+    "ARCHITECTURE.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node examples/demo.mjs",
+    "sync": "node scripts/check-rules-sync.mjs",
+    "check:readme": "node scripts/check-readme-commands.mjs",
+    "mutate": "node scripts/mutate.mjs",
+    "stress": "node scripts/stress.mjs"
+  },
+  "keywords": [
+    "unicode",
+    "normalization",
+    "case-folding",
+    "identifier",
+    "collision",
+    "injectivity",
+    "idempotence",
+    "static-analysis",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "author": "LanYangYangCN",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LanYangYangCN/identproof.git"
+  }
+}

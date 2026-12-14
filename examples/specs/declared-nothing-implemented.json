@@ -1,0 +1,18 @@
+{
+  "name": "全声明但全没实现",
+  "description": "intent 声明了 6 个合并维度，而策略是恒等 —— 每一条声明都与实现相反。",
+  "domain": {
+    "profile": "printable",
+    "minLength": 1,
+    "maxLength": 4
+  },
+  "steps": [],
+  "intent": {
+    "caseInsensitive": true,
+    "normalizationInsensitive": true,
+    "compatNormalizationInsensitive": true,
+    "ignoreWhitespace": true,
+    "ignorePunctuation": true,
+    "ignoreDefaultIgnorable": true
+  }
+}

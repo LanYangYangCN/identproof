@@ -1,0 +1,15 @@
+{
+  "name": "实现了但没声明",
+  "description": "策略折叠大小写，但 intent 为空 —— 用户以为 \"A\" 与 \"a\" 不同，系统当同一个。",
+  "domain": {
+    "profile": "ascii-ident",
+    "minLength": 1,
+    "maxLength": 2
+  },
+  "steps": [
+    {
+      "kind": "lowercase"
+    }
+  ],
+  "intent": {}
+}

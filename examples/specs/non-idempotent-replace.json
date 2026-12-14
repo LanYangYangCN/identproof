@@ -1,0 +1,17 @@
+{
+  "name": "非幂等替换",
+  "description": "策略把每个 \"a\" 换成 \"aa\"：作用一次 \"a\"→\"aa\"，作用两次 →\"aaaa\"。同一份输入在不同轮次得到不同键。",
+  "domain": {
+    "profile": "ascii-ident",
+    "minLength": 1,
+    "maxLength": 2
+  },
+  "steps": [
+    {
+      "kind": "replace",
+      "pattern": "a",
+      "to": "aa"
+    }
+  ],
+  "intent": {}
+}

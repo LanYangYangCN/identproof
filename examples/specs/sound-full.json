@@ -1,0 +1,21 @@
+{
+  "name": "完整正确配置",
+  "description": "域 = ASCII 标识符（含 - . _），长度 ≤2；策略 = NFC + 完整大小写折叠，只声明 caseInsensitive（该域里唯一可达的合并维度）。三条义务全部成立。",
+  "domain": {
+    "profile": "ascii-ident-dash",
+    "minLength": 1,
+    "maxLength": 2
+  },
+  "steps": [
+    {
+      "kind": "normalize",
+      "form": "NFC"
+    },
+    {
+      "kind": "casefold"
+    }
+  ],
+  "intent": {
+    "caseInsensitive": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "无界域",
+  "description": "profile=xid 且无长度上限 —— 域不可穷举，单射性只能弃权。",
+  "domain": {
+    "profile": "xid"
+  },
+  "steps": [
+    {
+      "kind": "lowercase"
+    }
+  ],
+  "intent": {
+    "caseInsensitive": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "折叠出域",
+  "description": "域上限 2 个码点且显式允许 \"ß\"，策略做完整大小写折叠 —— \"ß\" 折成 \"ss\"，键长度 2 但 \"aß\" 折成 \"ass\" 超出上限。",
+  "domain": {
+    "profile": "ascii-ident",
+    "minLength": 1,
+    "maxLength": 2,
+    "extraAllowed": [
+      "ß"
+    ]
+  },
+  "steps": [
+    {
+      "kind": "casefold"
+    }
+  ],
+  "intent": {
+    "caseInsensitive": true
+  }
+}
